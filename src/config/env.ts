@@ -31,12 +31,12 @@ export const env = {
   DATABASE_URL: process.env.DATABASE_URL || '',
 
   CLIENT_URL:
-    process.env.CLIENT_URL || 'http://localhost:3001',
+    process.env.CLIENT_URL || 'http://localhost:3000',
 
   APP_BASE_URL:
     process.env.APP_BASE_URL ||
     process.env.CLIENT_URL ||
-    'http://localhost:3001',
+    'http://localhost:3000',
 
   EMAIL_PROVIDER:
     (process.env.EMAIL_PROVIDER || 'resend').toLowerCase(),
